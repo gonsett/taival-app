@@ -1,0 +1,12 @@
+{
+  "appId": "xyz.quantumcoffee.taival",
+  "appName": "Taival",
+  "webDir": "dist",
+  "server": {
+    "url": "https://app.taival.quantumcoffee.xyz",
+    "allowNavigation": ["app.taival.quantumcoffee.xyz", "*.supabase.co", "flow.polar.com", "auth.polar.com"]
+  },
+  "backgroundColor": "#0a0a0b",
+  "android": { "useLegacyBridge": true },
+  "ios": { "contentInset": "never" }
+}
