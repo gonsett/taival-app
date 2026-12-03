@@ -87,5 +87,9 @@
 			</array>
 		</dict>
 	</array>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Para guardar la postal de tus medallas en tus fotos.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Para guardar la postal de tus medallas en el álbum Taival.</string>
 </dict>
 </plist>
